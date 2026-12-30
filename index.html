@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Fantasy Roleplay — seu mundo, seus personagens, sua história.">
+  <title>Fantasy Roleplay</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div><strong>FANTASY</strong><span>ROLEPLAY</span></div>
+      </div>
+      <button class="primary wide" id="newCampaignBtn">＋ Nova campanha</button>
+      <div class="nav-label">BIBLIOTECA</div>
+      <button class="nav-item active" data-view="campaigns">▤ <span>Campanhas</span></button>
+      <button class="nav-item" data-view="characters">♙ <span>Personagens</span></button>
+      <button class="nav-item" data-view="worlds">♜ <span>Mundos</span></button>
+      <div class="nav-label">SISTEMA</div>
+      <button class="nav-item" data-view="settings">⚙ <span>Configurações da IA</span></button>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span id="connectionLabel">IA não configurada</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Abrir menu">☰</button>
+        <div class="crumb" id="breadcrumb">Biblioteca <span>/</span> Campanhas</div>
+        <div class="top-actions">
+          <button class="icon-btn" id="settingsShortcut" title="Configurações">⚙</button>
+          <div class="avatar">V</div>
+        </div>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

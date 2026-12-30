@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Roleplay",
+  "short_name": "Fantasy RP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17130f",
+  "theme_color": "#17130f",
+  "description": "RPG narrativo de fantasia personalizável",
+  "icons": []
+}
